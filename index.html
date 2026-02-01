@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUHAMED KHALID | OFFICIAL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Inter:wght@400;700;900&family=JetBrains+Mono&family=Orbitron:wght@900&family=Righteous&family=Syncopate:wght@700&family=Pacifico&family=Playfair+Display:ital,wght@1,900&family=Montserrat:wght@900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: { darkBg: '#050505', lightBg: '#f8fafc', accent: '#6366f1' }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { transition: background-color 0.4s ease, color 0.4s ease; font-family: 'Inter', sans-serif; overflow-x: hidden; }
+        .glass { backdrop-filter: blur(20px); background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); }
+        .light .glass { background: rgba(0, 0, 0, 0.02); border: 1px solid rgba(0, 0, 0, 0.08); }
+        .font-morph { transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); display: inline-block; }
+        #dynamic-btn { transition: background-color 0.8s ease, transform 0.3s ease; }
+        .profile-frame {
+            padding: 12px; background: linear-gradient(45deg, #6366f1, #f43f5e, #eab308);
+            border-radius: 60px; box-shadow: 0 30px 60px rgba(99, 102, 241, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-darkBg text-slate-200">
+
+    <nav class="fixed top-0 w-full z-[100] glass py-4 px-8 flex justify-between items-center">
+        <div class="text-2xl font-black uppercase">MK<span class="text-indigo-500">.</span></div>
+        <div class="hidden md:flex gap-8 text-[10px] font-bold uppercase tracking-widest">
+            <a href="#about" class="hover:text-indigo-500 transition">About</a>
+            <a href="#skills" class="hover:text-indigo-500 transition">Skills</a>
+            <a href="#projects" class="hover:text-indigo-500 transition">Projects</a>
+            <a href="#contact" class="hover:text-indigo-500 transition">Contact</a>
+        </div>
+        <div class="flex items-center gap-4">
+            <button id="theme-toggle" class="p-2 glass rounded-2xl hover:scale-110 transition"><i data-lucide="moon" id="theme-icon" class="text-indigo-400 w-5 h-5"></i></button>
+            <button onclick="openAdmin()" class="bg-indigo-600 text-white px-5 py-2.5 rounded-xl text-[10px] font-black uppercase tracking-tighter">Admin</button>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex flex-col justify-center items-center text-center px-6">
+        <h1 id="hero-name" class="font-morph text-5xl md:text-[8rem] font-black uppercase tracking-tighter mb-4 leading-none">Muhamed Khalid</h1>
+        <p id="hero-desc" class="font-morph text-gray-500 max-w-xl text-lg md:text-2xl font-medium mb-10">Jeddah's Premium UX Engineer.</p>
+        <a href="#contact" id="dynamic-btn" class="px-12 py-4 rounded-full text-white font-black uppercase tracking-widest text-sm shadow-2xl inline-block">Get In Touch</a>
+    </section>
+
+    <section id="about" class="max-w-6xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-20 items-center">
+        <div class="flex justify-center order-2 md:order-1">
+            <div class="profile-frame w-full max-w-sm">
+                <img src="1.jpg" alt="Muhamed Khalid" class="rounded-[50px] w-full aspect-square object-cover bg-neutral-900 border-8 border-black/10">
+            </div>
+        </div>
+        <div class="order-1 md:order-2">
+            <h2 class="text-xs font-black uppercase tracking-[0.4em] text-indigo-500 mb-4">The Persona</h2>
+            <h3 class="text-5xl font-bold mb-8 leading-tight">Art & Engineering.</h3>
+            <p class="text-gray-400 text-lg leading-relaxed mb-8">Specializing in high-end digital architecture in Saudi Arabia. I bring brands to life with motion and clean logic.</p>
+            <div class="flex gap-8">
+                <div class="p-6 glass rounded-3xl w-full text-center"><p class="text-3xl font-black">10+</p><p class="text-[10px] font-bold uppercase mt-2">Works</p></div>
+                <div class="p-6 glass rounded-3xl w-full text-center"><p class="text-3xl font-black">KSA</p><p class="text-[10px] font-bold uppercase mt-2">Jeddah</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="max-w-6xl mx-auto px-6 py-24">
+        <h2 class="text-3xl font-black mb-12 uppercase">My Skills</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="glass p-10 rounded-[40px] hover:border-indigo-500 transition-all duration-700">
+                <i data-lucide="layout" class="text-indigo-500 mb-6 w-10 h-10"></i>
+                <h4 class="text-xl font-bold mb-2 uppercase">UX Design</h4>
+                <p class="text-gray-500 text-sm">User journey and premium visuals.</p>
+            </div>
+            <div class="glass p-10 rounded-[40px] hover:border-rose-500 transition-all duration-700">
+                <i data-lucide="code" class="text-rose-500 mb-6 w-10 h-10"></i>
+                <h4 class="text-xl font-bold mb-2 uppercase">Frontend</h4>
+                <p class="text-gray-500 text-sm">Fast-loading, responsive interfaces.</p>
+            </div>
+            <div class="glass p-10 rounded-[40px] hover:border-emerald-500 transition-all duration-700">
+                <i data-lucide="zap" class="text-emerald-500 mb-6 w-10 h-10"></i>
+                <h4 class="text-xl font-bold mb-2 uppercase">Systems</h4>
+                <p class="text-gray-500 text-sm">Secure and optimized backends.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="max-w-6xl mx-auto px-6 py-24">
+        <h2 class="text-3xl font-black mb-12 uppercase tracking-tighter">Selected Works</h2>
+        <div id="project-list" class="grid md:grid-cols-2 gap-10"></div>
+    </section>
+
+    <section id="contact" style="max-width: 1200px; margin: 0 auto; padding: 120px 24px; border-top: 1px solid rgba(255,255,255,0.05);">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 80px;">
+        
+        <div>
+            <h2 style="font-size: 40px; font-weight: 900; margin-bottom: 40px; color: #6366f1; text-transform: uppercase; letter-spacing: -1px;">Connect</h2>
+            
+            <div style="height: 320px; background: rgba(255,255,255,0.03); border-radius: 40px; overflow: hidden; margin-bottom: 32px; border: 1px solid rgba(255,255,255,0.08);">
+                <iframe 
+                    width="100%" 
+                    height="100%" 
+                    frameborder="0" 
+                    style="border:0; filter: grayscale(1) invert(1) brightness(0.7);" 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d237684.7612711663!2d39.00331002366718!3d21.43909121960251!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15c3d01fb1137e59%3A0xe059579733b1176c!2sJeddah%20Saudi%20Arabia!5e0!3m2!1sen!2s!4v1700000000000" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center;">
+                <a href="https://www.youtube.com/@Mekihub" target="_blank" style="padding: 20px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 24px; color: #fff; transition: all 0.3s;" onmouseover="this.style.color='#ff0000'; this.style.borderColor='#ff0000'" onmouseout="this.style.color='#fff'; this.style.borderColor='rgba(255,255,255,0.08)'">
+                    <i data-lucide="youtube"></i>
+                </a>
+                <a href="https://www.tiktok.com/@mi.xova1?_r=1&_t=ZS-93UnAAthA8O" target="_blank" style="padding: 20px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 24px; color: #fff; transition: all 0.3s;" onmouseover="this.style.color='#00f2ea'; this.style.borderColor='#00f2ea'" onmouseout="this.style.color='#fff'; this.style.borderColor='rgba(255,255,255,0.08)'">
+                    <svg style="width: 24px; height: 24px; fill: currentColor;" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.04-.1z"/></svg>
+                </a>
+                <a href="https://www.instagram.com/mi.xora08?igsh=NnR2bHE4ZzVvazJl" target="_blank" style="padding: 20px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 24px; color: #fff; transition: all 0.3s;" onmouseover="this.style.color='#e1306c'; this.style.borderColor='#e1306c'" onmouseout="this.style.color='#fff'; this.style.borderColor='rgba(255,255,255,0.08)'">
+                    <i data-lucide="instagram"></i>
+                </a>
+                <a href="https://wa.me/96652468091" target="_blank" style="display: flex; align-items: center; gap: 12px; padding: 16px 24px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 24px; color: #fff; text-decoration: none; transition: all 0.3s;" onmouseover="this.style.color='#25d366'; this.style.borderColor='#25d366'" onmouseout="this.style.color='#fff'; this.style.borderColor='rgba(255,255,255,0.08)'">
+                    <i data-lucide="message-circle"></i>
+                    <span style="font-family: 'Inter', sans-serif; font-weight: 700; font-size: 14px;">+966 524 680 91</span>
+                </a>
+            </div>
+        </div>
+
+        <div style="background: rgba(255,255,255,0.02); padding: 48px; border-radius: 50px; border: 1px solid rgba(255,255,255,0.08);">
+            <h3 style="font-size: 20px; font-weight: 700; margin-bottom: 32px; text-transform: uppercase; letter-spacing: 2px;">Message Me</h3>
+            <form style="display: flex; flex-direction: column; gap: 24px;">
+                <input type="text" placeholder="Name" style="width: 100%; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 20px; border-radius: 16px; color: #fff; outline: none;">
+                <textarea placeholder="Your Vision" rows="5" style="width: 100%; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 20px; border-radius: 16px; color: #fff; outline: none; resize: none;"></textarea>
+                <button type="submit" style="width: 100%; background: #fff; color: #000; padding: 20px; border-radius: 16px; font-weight: 900; text-transform: uppercase; letter-spacing: 2px; border: none; cursor: pointer; transition: 0.3s;" onmouseover="this.style.background='#6366f1'; this.style.color='#fff'" onmouseout="this.style.background='#fff'; this.style.color='#000'">Send Now</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<footer style="width: 100%; padding: 60px 20px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 15px; border-top: 1px solid rgba(255, 255, 255, 0.05);">
+    <div style="font-family: 'Inter', sans-serif; font-weight: 900; font-size: 20px; letter-spacing: -1px; text-transform: uppercase; color: #f1f5f9;">
+        MK<span style="color: #6366f1;">.</span>
+    </div>
+    <div style="font-family: 'Inter', sans-serif; font-size: 10px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5em; color: #475569;">
+        &copy; 2026 MUHAMED KHALID <span style="margin: 0 10px; opacity: 0.3;">|</span> JEDDAH, KSA
+    </div>
+    <p style="font-family: 'Inter', sans-serif; font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.2em; color: #1e293b; margin-top: 5px;">
+        All Rights Reserved
+    </p>
+</footer>
+
+
+    <div id="admin-modal" class="fixed inset-0 z-[200] bg-black/98 backdrop-blur-2xl hidden flex items-center justify-center p-6 text-white overflow-y-auto">
+        <div class="glass p-10 rounded-[50px] max-w-md w-full my-auto">
+            <div id="admin-login-ui">
+                <h3 class="text-2xl font-black mb-8 uppercase text-center">Security Key</h3>
+                <input type="password" id="admin-key" placeholder="••••" class="w-full bg-white/10 border border-white/10 p-5 rounded-2xl mb-6 text-center text-3xl outline-none text-white">
+                <button onclick="checkAdmin()" class="w-full bg-indigo-600 py-5 rounded-2xl font-black uppercase">Unlock CMS</button>
+            </div>
+            <div id="admin-panel-ui" class="hidden space-y-6">
+                <h3 class="text-xl font-bold uppercase">New Project</h3>
+                <input type="text" id="p-title" placeholder="Project Name" class="w-full bg-white/10 border border-white/10 p-5 rounded-2xl outline-none text-white">
+                <input type="file" id="p-img-file" accept="image/*" class="w-full bg-white/5 p-4 rounded-xl text-xs">
+                <input type="text" id="p-link" placeholder="View Site URL" class="w-full bg-white/10 border border-white/10 p-5 rounded-2xl outline-none text-white">
+                <button onclick="publishProject()" class="w-full bg-emerald-600 py-5 rounded-2xl font-black">Publish</button>
+                
+                <hr class="border-white/10">
+                <h4 class="text-xs font-black uppercase tracking-widest text-gray-400">Recent Projects</h4>
+                <div id="admin-recent-list" class="space-y-2 max-h-40 overflow-y-auto pr-2"></div>
+            </div>
+            <button onclick="closeAdmin()" class="w-full mt-6 text-gray-500 text-xs font-bold uppercase">Close</button>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+
+        // 1. THEME ENGINE
+        const themeBtn = document.getElementById('theme-toggle');
+        const themeIcon = document.getElementById('theme-icon');
+        themeBtn.addEventListener('click', () => {
+            document.documentElement.classList.toggle('dark');
+            document.documentElement.classList.toggle('light');
+            const isLight = document.documentElement.classList.contains('light');
+            document.body.style.backgroundColor = isLight ? '#f8fafc' : '#050505';
+            document.body.style.color = isLight ? '#0f172a' : '#f1f5f9';
+            themeIcon.setAttribute('data-lucide', isLight ? 'sun' : 'moon');
+            lucide.createIcons();
+        });
+
+        // 2. MORPHING ENGINE
+        const fonts = ['Inter', 'Orbitron', 'Bungee', 'Righteous', 'Syncopate', 'Pacifico', 'Playfair Display', 'Montserrat', 'JetBrains Mono'];
+        const colors = ['#6366f1', '#f43f5e', '#10b981', '#f59e0b', '#ec4899', '#06b6d4'];
+        let idx = 0;
+        setInterval(() => {
+            const currentFont = fonts[idx % fonts.length];
+            const currentColor = colors[idx % colors.length];
+            document.getElementById('hero-name').style.fontFamily = currentFont;
+            document.getElementById('hero-name').style.color = currentColor;
+            document.getElementById('hero-desc').style.fontFamily = currentFont;
+            document.getElementById('dynamic-btn').style.backgroundColor = currentColor;
+            idx++;
+        }, 1000);
+
+        // 3. CMS LOGIC (Gallery Upload + Admin Management)
+        let projects = JSON.parse(localStorage.getItem('myProjects')) || [];
+        function openAdmin() { document.getElementById('admin-modal').classList.remove('hidden'); renderAdminRecent(); }
+        function closeAdmin() { document.getElementById('admin-modal').classList.add('hidden'); }
+        function checkAdmin() {
+            if(document.getElementById('admin-key').value === 'Ibxmame') {
+                document.getElementById('admin-login-ui').classList.add('hidden');
+                document.getElementById('admin-panel-ui').classList.remove('hidden');
+            } else { alert('Access Denied'); }
+        }
+
+        function publishProject() {
+            const title = document.getElementById('p-title').value;
+            const link = document.getElementById('p-link').value;
+            const fileInput = document.getElementById('p-img-file');
+            
+            if(!title || !fileInput.files[0]) return alert('Title and Image required!');
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                projects.unshift({ title, link, img: e.target.result });
+                localStorage.setItem('myProjects', JSON.stringify(projects));
+                renderProjects();
+                renderAdminRecent();
+                document.getElementById('p-title').value = '';
+                document.getElementById('p-link').value = '';
+                fileInput.value = '';
+            };
+            reader.readAsDataURL(fileInput.files[0]);
+        }
+
+        function deleteProject(i) {
+            projects.splice(i, 1);
+            localStorage.setItem('myProjects', JSON.stringify(projects));
+            renderProjects();
+            renderAdminRecent();
+        }
+
+        function renderAdminRecent() {
+            const recent = document.getElementById('admin-recent-list');
+            recent.innerHTML = projects.map((p, i) => `
+                <div class="flex justify-between items-center p-3 glass rounded-xl text-xs">
+                    <span>${p.title}</span>
+                    <button onclick="deleteProject(${i})" class="text-red-500">Delete</button>
+                </div>
+            `).join('');
+        }
+
+        function renderProjects() {
+            const list = document.getElementById('project-list');
+            list.innerHTML = projects.map((p, i) => `
+                <div class="glass rounded-[40px] overflow-hidden group">
+                    <div class="h-80 bg-neutral-900 overflow-hidden">
+                        <img src="${p.img}" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                    </div>
+                    <div class="p-10 flex flex-col gap-2">
+                        <h4 class="text-2xl font-black uppercase tracking-tighter">${p.title}</h4>
+                        <a href="${p.link}" target="_blank" class="text-blue-500 font-bold uppercase text-xs tracking-widest mt-2 hover:underline">
+                            View Site >
+                        </a>
+                    </div>
+                </div>
+            `).join('');
+            if(projects.length === 0) list.innerHTML = '<p class="col-span-full text-center text-gray-700 italic">Gallery is empty.</p>';
+            lucide.createIcons();
+        }
+        renderProjects();
+    </script>
+</body>
+</html>
